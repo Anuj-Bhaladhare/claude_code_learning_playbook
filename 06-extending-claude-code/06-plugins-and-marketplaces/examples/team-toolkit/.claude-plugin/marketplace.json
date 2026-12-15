@@ -1,0 +1,13 @@
+{
+  "name": "team-marketplace",
+  "description": "Plugins for our team's Claude Code setup",
+  "owner": {
+    "name": "<your-team>"
+  },
+  "plugins": [
+    {
+      "name": "team-toolkit",
+      "source": "./"
+    }
+  ]
+}

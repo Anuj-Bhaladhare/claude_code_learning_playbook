@@ -1,0 +1,6 @@
+# Copy to your project root as .worktreeinclude
+# Uses .gitignore syntax. Only files that match AND are gitignored get copied
+# into each new worktree Claude Code creates. Tracked files are never duplicated.
+.env
+.env.local
+config/secrets.json

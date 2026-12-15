@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "claude-code-docs": {
+      "type": "http",
+      "url": "https://code.claude.com/docs/mcp"
+    },
+    "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    },
+    "issues": {
+      "type": "http",
+      "url": "${ISSUES_MCP_URL:-https://mcp.example.com/mcp}",
+      "headers": {
+        "Authorization": "Bearer ${ISSUES_API_TOKEN}"
+      }
+    }
+  }
+}

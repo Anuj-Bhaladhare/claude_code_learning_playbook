@@ -1,0 +1,9 @@
+{
+  "name": "team-toolkit",
+  "description": "Our team's Claude Code setup: API conventions, release notes, file protection and formatting",
+  "version": "1.0.0",
+  "author": {
+    "name": "<your-team>"
+  },
+  "license": "MIT"
+}
